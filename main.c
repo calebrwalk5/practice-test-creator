@@ -1,7 +1,7 @@
-# README
-# This only works on Linux, edit or comment out line 103 for use on other operating systems.
-# This is set up for 4-option multiple choice tests. Edit line 15 to change the amount of options.
-# This program does not save your test until you've filled out the amount of questions that you specified are in the test. Act accordingly.
+// README
+// This only works on Linux, edit or comment out line 103 for use on other operating systems.
+// This is set up for 4-option multiple choice tests. Edit line 15 to change the amount of options.
+// This program does not save your test until you've filled out the amount of questions that you specified are in the test. Act accordingly.
 
 #include <stdio.h>
 #include <stdlib.h>
@@ -140,3 +140,4 @@ void takeTest() {
     printf("\n=== Test Complete ===\n");
     printf("Score: %d / %d (%.1f%%)\n", score, n, (score * 100.0) / n);
 }
+
